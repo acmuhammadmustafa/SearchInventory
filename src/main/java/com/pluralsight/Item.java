@@ -1,11 +1,11 @@
 package com.pluralsight;
 
-public class Items {
+public class Item {
     private int itemID;
     private String itemName;
     private double itemPrice;
 
-    public Items(int itemID, String itemName, double itemPrice) {
+    public Item(int itemID, String itemName, double itemPrice) {
         this.itemID = itemID;
         this.itemName = itemName;
         this.itemPrice = itemPrice;
@@ -34,5 +34,8 @@ public class Items {
     public void setItemPrice(double itemPrice) {
         this.itemPrice = itemPrice;
     }
-
+@Override
+    public String toString() {
+        return String.format("%d %s $%.2f", itemID,itemName,itemPrice);
+}
 }
